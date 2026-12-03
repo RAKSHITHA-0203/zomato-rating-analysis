@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments and test/build output
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Jupyter and IDE files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.log
+
+# Local data is not redistributed; the source dataset is large and third-party owned.
+data/*.csv
+data/*.zip
+data/*.gz
+
+# OS metadata
+Thumbs.db
+.DS_Store
